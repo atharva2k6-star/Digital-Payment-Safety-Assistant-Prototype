@@ -1,5 +1,5 @@
 import uuid
-from typing import Dict, Any, List
+from typing import Dict, Any, List, Optional
 from schemas.safety import (
     TextCheckRequest,
     GuidedCheckRequest,
